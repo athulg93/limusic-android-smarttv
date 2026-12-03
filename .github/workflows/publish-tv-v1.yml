@@ -1,0 +1,29 @@
+name: Publish Limusic TV v1.0
+on:
+  push:
+    branches: [master]
+    paths: [.github/workflows/publish-tv-v1.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and publish the tested APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          apk=releases/Limusic-TV-debug.apk
+          test "$(git hash-object "$apk")" = "c24676df0e081ae71915d2cf5089aa19bffed2ae"
+          sha256sum "$apk"
+          existing_tag="$(git ls-remote --refs origin refs/tags/v1.0)"
+          if [[ -n "$existing_tag" ]]; then
+            test "${existing_tag%%$'\t'*}" = "$GITHUB_SHA"
+          fi
+          gh release create v1.0 "$apk#Limusic TV APK" \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Limusic TV v1.0" --latest \
+            --notes "First Limusic TV release. Includes the remote-friendly TV player, Now Playing and Queue, and Play Anywhere pairing and handoff. This is the exact debug-signed universal APK tested on the Jio set-top box. Includes 32-bit and 64-bit ARM support."

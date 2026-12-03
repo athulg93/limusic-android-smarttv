@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_search_hint">Search songs</string>
+    <string name="tv_search">Search</string>
+    <string name="tv_searching">Searching…</string>
+    <string name="tv_search_results">Search results</string>
+    <string name="tv_no_results">No songs found</string>
+    <string name="tv_search_failed">Search is unavailable. Try again.</string>
+    <string name="tv_connecting">Connecting to the player…</string>
+    <string name="tv_connection_failed">Could not connect to the player. Reopen Limusic to try again.</string>
+    <string name="tv_playback_failed">Could not start playback. Try another song.</string>
+    <string name="tv_nothing_playing">Nothing playing</string>
+    <string name="tv_play">Play</string>
+    <string name="tv_pause">Pause</string>
+    <string name="tv_link_devices">Link devices</string>
+    <string name="tv_linked_devices">Linked devices · %1$s</string>
+    <string name="tv_show_pairing_code">Show pairing code</string>
+    <string name="tv_enter_pairing_code">Enter a pairing code</string>
+    <string name="tv_requesting_code">Getting a pairing code…</string>
+    <string name="tv_pairing_code_message">Enter %1$s in Settings → Devices on your phone. The code can be used once and expires after %2$d seconds.</string>
+    <string name="tv_pairing_code_expired">Code expired. Open Link devices to get a new one.</string>
+    <string name="tv_pairing_code_hint">Six-character code</string>
+    <string name="tv_invalid_pairing_code">Enter a valid, unused pairing code.</string>
+    <string name="tv_link_unreachable">Could not reach device linking. Check your connection and try again.</string>
+    <string name="tv_link_unsupported">This server does not support device linking.</string>
+    <string name="tv_unlink_this_tv">Unlink this TV</string>
+    <string name="tv_unlink_this_tv_confirm">Remove this TV from your linked devices?</string>
+    <string name="tv_continue_here">Continue on this TV</string>
+    <string name="tv_now_playing">Now Playing</string>
+    <string name="tv_queue">Queue</string>
+    <string name="tv_queue_empty">The queue is empty.</string>
+    <string name="tv_current_track">Playing • %1$s</string>
+    <string name="tv_playing_on">Playing on %1$s</string>
+    <string name="tv_playback_time">%1$s / %2$s</string>
+    <string name="tv_seek">Playback position</string>
+    <string name="tv_previous">Previous</string>
+    <string name="tv_next">Next</string>
+    <string name="tv_back">Back</string>
+</resources>
